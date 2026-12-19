@@ -18,7 +18,7 @@ REST API для управления контентом медиапортала
 1. Склонировать репозиторий:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/MaxUfimtsev/content-management-system.git
 cd content-management-system
 ```
 
@@ -70,4 +70,4 @@ docker compose down
 mvn test
 ```
 
-В проекте используются модульные и интеграционные тесты для проверки работы сервисов и API.# Content Management System
+В проекте используются модульные и интеграционные тесты для проверки работы сервисов и API.
